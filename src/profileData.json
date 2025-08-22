@@ -1,0 +1,116 @@
+{
+  "skills": {
+    "Backend & DevOps": [".NET", "Node.js", "IIS Server", "GitLab CI/CD", "Docker", "Socket Communication"],
+    "Frontend": ["Angular", "React", "Micro Frontend", "RxJS", "Nx Monorepo"],
+    "Blockchain": ["Ethereum", "Smart Contracts", "ERC-20", "ERC-721", "DApps"],
+    "Testing": ["Playwright", "Robot Framework", "Test Automation"],
+    "Databases": ["MongoDB", "NoSQL", "SQL"],
+    "Protocols": ["OPC UA", "MTP", "NAMUR Standard"]
+  },
+  "experience": [
+    {
+      "title": "Senior Software Engineer",
+      "company": "Siemens",
+      "period": "03/2022 - Current",
+      "location": "Bengaluru",
+      "color": "from-purple-500 to-pink-500",
+      "projects": [
+        {
+          "name": "Simatic Live-Link",
+          "description": "Industrial automation platform with drag-and-drop device integration",
+          "tech": ["Angular", "Node.js", "OPC UA", "Socket Communication", "Robot Framework"]
+        },
+        {
+          "name": "MTP Studio",
+          "description": "Modular device visualization platform with Micro Frontend architecture",
+          "tech": ["Angular", ".NET", "MX Graph", "Playwright", "GitLab CI/CD"]
+        }
+      ]
+    },
+    {
+      "title": "Senior Frontend Developer",
+      "company": "Accenture",
+      "period": "07/2019 - 03/2022",
+      "location": "Bengaluru",
+      "color": "from-blue-500 to-cyan-500",
+      "projects": [
+        {
+          "name": "Swisscom Platform",
+          "description": "Telecommunications e-commerce platform for partners like Vodafone and Airtel",
+          "tech": ["Angular", "Micro Frontend", "Nx Monorepo", "RxJS", "SAFe Agile"]
+        }
+      ]
+    },
+    {
+      "title": "Senior Software Engineer",
+      "company": "EY",
+      "period": "10/2017 - 07/2019",
+      "location": "Trivandrum",
+      "color": "from-green-500 to-teal-500",
+      "projects": [
+        {
+          "name": "Blockchain Asset Tokenization",
+          "description": "Digital asset tokenization platform using blockchain technology",
+          "tech": ["React", "Angular", "Node.js", "ERC-721", "ERC-20", "Smart Contracts"]
+        }
+      ]
+    },
+    {
+      "title": "Software Engineer",
+      "company": "HCL",
+      "period": "11/2014 - 05/2017",
+      "location": "Chennai",
+      "color": "from-orange-500 to-red-500",
+      "projects": [
+        {
+          "name": "Marlin LeaseRep",
+          "description": "MEAN stack leasing platform modernization",
+          "tech": ["MEAN Stack", "MongoDB", "AngularJS"]
+        },
+        {
+          "name": "Loan Application Portal",
+          "description": "Digital lending platform with DocuSign integration",
+          "tech": ["AngularJS", "Bootstrap", "Node.js", "DocuSign", "SSO"]
+        }
+      ]
+    }
+  ],
+  "accomplishments": [
+    { "text": "Delivered drag-and-drop industrial automation platform improving configurability", "icon": "Code" },
+    { "text": "Spearheaded Micro Frontend architecture design enhancing scalability", "icon": "Users" },
+    { "text": "Automated 50+ test cases using Robot Framework and Playwright", "icon": "Zap" },
+    { "text": "Built blockchain asset tokenization platform using ERC-20/721", "icon": "Database" },
+    { "text": "Integrated OPC UA protocols for real-time industrial device monitoring", "icon": "Globe" },
+    { "text": "Reduced processing time by 25% through DocuSign integration", "icon": "Award" },
+    { "text": "Implemented CI/CD pipelines using GitLab", "icon": "Code" },
+    { "text": "Led collaboration between Indian and European teams", "icon": "Users" }
+  ],
+  "contact": [
+    { "icon": "MapPin", "text": "Bangalore, India" },
+    { "icon": "Phone", "text": "+91 9176329248" },
+    { "icon": "Mail", "text": "vivinprasannaa@outlook.com" },
+    { "icon": "Globe", "text": "LinkedIn Profile", "link": "https://www.linkedin.com/in/vivin-prasannaa-92115b24/" }
+  ],
+  "resumeUrl": "https://drive.google.com/file/d/1FKepDoW-ZSl9XbSkaWEKB6RQBhzjZeHd/view?usp=sharing",
+  "images": {
+    "hero": "https://images.unsplash.com/photo-1719400471588-575b23e27bd7?ixid=M3w3MjUzNDh8MHwxfHNlYXJjaHwxfHxzb2Z0d2FyZSUyMGRldmVsb3BlciUyMGNvZGluZyUyMHByb2dyYW1taW5nJTIwd29ya3NwYWNlfGVufDB8fHx8MTc1NTY2Nzk0OHww&ixlib=rb-4.1.0&fit=fillmax&h=400&w=800"
+  },
+  "summary": {
+    "name": "VIVIN PRASANNAA",
+    "title": "Senior Frontend Developer & Architect",
+    "description": "Crafting beautiful, scalable web experiences with 10+ years of expertise in React, Angular, and modern frontend technologies",
+    "professional": "Results-driven Senior Software Engineer with over 10 years of experience in building scalable web and industrial automation applications. Strong expertise in full stack development using Angular, React, Node.js, and .NET, with hands-on experience in Micro Frontend Architecture, blockchain platforms, and real-time communication systems."
+  },
+  "certifications": [
+    "SAFe® 5 Certified Agilist",
+    "R3 Corda Certified"
+  ],
+  "education": {
+    "degree": "Bachelor of Technology",
+    "field": "Computer Science",
+    "languages": [
+      "English - Bilingual (C2)",
+      "German - Beginner (A1)"
+    ]
+  }
+}
